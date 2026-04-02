@@ -1,0 +1,16 @@
+{
+  "name": "ia-audio-transfer",
+  "version": "1.0.0",
+  "description": "project to translate audio message in text ",
+  "license": "ISC",
+  "author": "Eliel Dias Matos",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.0",
+    "openai": "^6.33.0"
+  }
+}
